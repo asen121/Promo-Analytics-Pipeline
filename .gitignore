@@ -1,0 +1,29 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+airflow-venv/
+
+# Airflow runtime & SQLite metadata DB
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.db-bak
+*.venv-bak
+airflow.cfg
+webserver_config.py
+
+# Secrets & local configs
+.env
+.env.*
+*.pem
+*.key
+*.p8
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
